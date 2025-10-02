@@ -1,0 +1,27 @@
+/* Custom styles for hover, shadows, drag highlight, and responsive tweaks */
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+input[type="file"] {
+  cursor: pointer;
+}
+
+button {
+  transition: 0.3s;
+}
+
+button:hover:enabled {
+  transform: scale(1.05);
+}
+
+#drop-area.drag-over {
+  background-color: #e0e7ff !important;
+}
+
+@media (max-width: 640px) {
+  #root {
+    padding: 10px;
+  }
+}
